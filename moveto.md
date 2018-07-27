@@ -1,0 +1,1 @@
+A instrução `moveto [X], [Y], [Z]` moverá o dispositivo para a posição X ,Y, Z do espaço, sem marcar o caminho da posição original para a nova posição. Por exemplo, o comando ``moveto 0,0,0` moverá o dispositivo para a origem do espaço.
