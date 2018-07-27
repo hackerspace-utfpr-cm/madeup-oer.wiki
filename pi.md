@@ -1,0 +1,1 @@
+A variável [[pi]] contém o valor da constante matemática pi (3,14159...).
