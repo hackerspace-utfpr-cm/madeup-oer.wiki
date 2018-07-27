@@ -8,5 +8,6 @@ repeat 180
 end
 nsides = 100
 revolve 1, 0, 0, 360
+```
 	
 Nesse exemplo, primeiramente movemos nossa seta para o centro do plano. Após isso, com o auxílio do [[repeat]], criamos um caminho em formato de meio círculo, ou seja, somente 180 graus (por isso o `repeat 180`). Posteriormente utilizamos o [[revolve]] para girar em torno do eixo X em 360 graus, configurando o parâmetro referente ao eixo X com valor diferente de zero, mantendo os demais eixos com zero e configurando o ângulo para 360.
