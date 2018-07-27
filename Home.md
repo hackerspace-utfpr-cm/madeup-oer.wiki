@@ -9,6 +9,10 @@ Para a orientação no espaço 3D, são necessários três comandos. Para exempl
 * [[pitch]]: movimento de "arfagem", no sentido "vertical" (similar ao balançar a cabeça para dizer "sim").
 * [[roll]]: movimento de rotação (similar ao balançar a cabeça para dizer "talvez").
 
+A criação de desenhos mais complexos geralmente requer o armazenamento temporário de valores e a repetição de instruções com determinados padrões. Para isso, podemos utilizar [[variável|variáveis]] e instruções de repetição.
+
+
+
 Quando deixamos o caminho ao movimentar com a seta, esse caminho é nada mais que uma linha usada como base para a solidificação. Caso não solidifiquemos o caminho, não teremos um objeto. As instruções de solidificação são:
 * [[dowel]]
 * [[extrude]]
@@ -22,3 +26,4 @@ O comportamento das instruções para solidificação é definido pelos parâmet
 * [[nsides]]
 * [[pi]]
 * [[e]]
+
