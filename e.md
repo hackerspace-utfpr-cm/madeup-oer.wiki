@@ -1,0 +1,1 @@
+A variável [[e]] possui o valor da constante matemática de Euler (2,718281...)
