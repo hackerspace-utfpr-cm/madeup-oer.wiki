@@ -1,8 +1,8 @@
 A linguagem definida pelo MadeUp permite a criação de objetos 3D a partir do tracejamento de caminhos em um espaço de três dimensões e a execução de solidificações desses caminhos. O dispositivo que faz e traceja os caminhos está, inicialmente, localizado no centro desse espaço 3D e ele deve ser movimentado para a criação de caminhos. No MadeUp, esse dispositivo é representado por uma seta.
 
 Os comandos mais básicos da linguagem contemplam a movimentação e a orientação no espaço 3D em que o desenho está sendo realizado. Os comandos para movimentação são:
-* [[move]]: movimenta o dispositivo para um ponto específico do espaço 3D, mas sem tracejar um caminho.
-* [[moveto]]: movimenta o dispositivo de acordo com a orientação atual, tracejando um caminho.
+* [[move]]: movimenta o dispositivo de acordo com a orientação atual, tracejando um caminho.
+* [[moveto]]: movimenta o dispositivo para um ponto específico do espaço 3D, mas sem tracejar um caminho.
 
 Para a orientação no espaço 3D, são necessários três comandos. Para exemplificar, considere sua cabeça.
 * [[yaw]]: movimento de "guinada", no sentido "horizontal" (similar ao balançar a cabeça para dizer "não").
