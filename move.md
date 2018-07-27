@@ -1,0 +1,1 @@
+A instrução `move \[X\]` movimenta o dispositivo X unidades na direção atual. Por exemplo, `move 10` irá movimentar 10 unidades em linha reta para onde a seta estará apontando.
