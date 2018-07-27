@@ -1,0 +1,1 @@
+Uma variável é capaz de armazenar um valor numérico ou um objeto 3D (produto de uma [[solidificação]]), associando tal valor a um nome. Para definir uma variável, basta escolhermos o nome dela e atribuir um valor desejado. Por exemplo, o comando `x = 10` cria uma variável de nome `x` e com o valor numérico `10`.
