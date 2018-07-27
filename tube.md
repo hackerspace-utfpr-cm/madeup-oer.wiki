@@ -1,0 +1,1 @@
+A instrução [[tube]] irá solidificar seu caminho em forma de tubo. O raio externo desse tubo é definida pela variável [[.radius]] e o raio interno vai ser definido pela variável [[.innerRadius]].
