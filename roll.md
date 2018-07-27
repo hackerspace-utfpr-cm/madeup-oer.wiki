@@ -1,0 +1,1 @@
+A instrução `roll X` rotaciona a seta em X graus em torno do eixo y para a direita. Por exemplo, se você utilizar o comando `roll 180`, você irá ver a parte de baixo de nossa seta, que é plana, diferente da parte de cima que tem um relevo.
