@@ -1,1 +1,1 @@
-A instrução `yaw X` rotaciona X graus à direita no sentido do eixo X. Por exemplo, o comando `yaw 90` rotacionará o dispositivo em 90 graus para a direita
+A instrução `yaw X` rotaciona X graus à direita no eixo Z. Por exemplo, o comando `yaw 90` rotacionará o dispositivo em 90 graus para a direita
