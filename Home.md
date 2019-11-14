@@ -71,3 +71,7 @@ Outros comandos suportados:
 * [[reverse]]
 * [[print]]
 * [[debug]]
+
+Comandos e parâmetros que gostaríamos de ter:
+* [[infill]]
+* [[support structure]]
