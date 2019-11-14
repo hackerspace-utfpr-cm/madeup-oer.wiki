@@ -1,0 +1,5 @@
+Support structure (estrutura de suporte) é uma parte de um modelo 3D cuja função é apenas sustentar a impressão de outra parte do modelo. Após a impressão, essa estrutura de suporte deve ser mecanicamente removida ou, se impressa de material solúvel, dissolvida no solvente adequado.
+
+Um exemplo típico de objeto 3D que requer uma estrutura de suporte é uma ponte ou um braço. Por serem objetos horizontalmente grandes, é necessário imprimir uma estrutura de suporte para manter o objeto estável.
+
+Na medida do possível, evita-se o uso de estruturas de suporte. Por exemplo, alterar a posição inicial de impressão, reduzir o tamanho horizontal do objeto suspenso ou reduzir o seu preenchimento (e consequentemente a massa) são formas de evitar a utilização de suportes. Dessa forma, economiza-se material e tempo de impressão.
